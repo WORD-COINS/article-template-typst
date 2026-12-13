@@ -1,6 +1,6 @@
 #import "/template/article.typ": article
 #import "@preview/cmarker:0.1.10"
-#import "@preview/mitex:0.2.7": mitex
+#import "@preview/mitex:0.2.8": mitex
 
 #show: article.with(
   title: "記事を執筆しよう",
